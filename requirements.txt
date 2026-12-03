@@ -1,0 +1,7 @@
+ultralytics>=8.1
+torch>=2.0
+torchvision
+opencv-python>=4.8
+numpy
+pillow
+lap            # Hungarian assignment used by ByteTrack

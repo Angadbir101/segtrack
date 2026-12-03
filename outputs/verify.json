@@ -1,0 +1,8 @@
+{
+  "images": 128,
+  "library_dets": 594,
+  "our_dets": 594,
+  "matched": 594,
+  "mean_box_iou": 0.9995818734169006,
+  "mean_mask_iou": 0.9893495400337482
+}

@@ -1,0 +1,19 @@
+{
+  "hardware": "x86_64 CPU, 2 threads, torch 2.15.0+cu132",
+  "yolov8n_box_map50": 0.6055903430603293,
+  "yolov8n_box_map50_95": 0.44705528350479173,
+  "yolov8n_seg_box_map50": 0.5913025184226491,
+  "yolov8n_seg_box_map50_95": 0.44147802044842627,
+  "yolov8n_seg_mask_map50": 0.5455823798682036,
+  "yolov8n_seg_mask_map50_95": 0.36478516525710314,
+  "stage_latency_ms_median": {
+    "preprocess_ms": 1.7025399999965884,
+    "inference_ms": 114.91525650001222,
+    "postprocess_ms": 3.849558000013076
+  },
+  "video_fps": {
+    "detect": 14.73854994506813,
+    "segment": 10.53939895907958,
+    "segment+track": 10.478582830564271
+  }
+}
